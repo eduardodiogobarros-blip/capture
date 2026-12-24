@@ -1,5 +1,7 @@
 # readme 
 # 📸 Capture - Snap to Google AI Mode (Ubuntu Wayland + Chrome)
+![Demo](./demo.gif)
+
 
 An automation tool for **Ubuntu (GNOME Wayland)** that lets you select any screen region using a global shortcut (`Ctrl + Shift + D`), brings Google Chrome to the foreground without duplicating tabs, and automatically uploads and submits the screenshot to **Google AI Mode** (`https://google.com`).
 
