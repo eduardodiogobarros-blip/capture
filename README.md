@@ -54,7 +54,7 @@ After running `install.sh`, the extension files are ready inside `~/extensao-ia`
 3. In the **top-right corner**, toggle **Developer mode** **ON**.
 4. In the **top-left corner**, click the **Load unpacked** button.
 5. In the file selection window:
-   * Navigate to your capture-main directory.
+   * Navigate to your Capture directory.
    * Select the `Snap-to-Google-AI-Package/chrome-extension` folder.
    * Click **Select** (or **Open**).
 6. Verify that **Google AI Auto-Paste & Send (v1.1)** appears in your extensions list with its toggle switched **ON** and zero errors.
