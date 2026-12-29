@@ -7,14 +7,19 @@ echo "=== 1. Installing System Dependencies ==="
 sudo apt update
 sudo apt install -y wget curl gpg flameshot wl-clipboard python3 gnome-shell-extension-manager pipx
 
-echo "=== 2. Installing Google Chrome (Official Repository) ==="
-if ! command -v google-chrome >/dev/null 2>&1; then
-    KEY_URL=$(printf "https://%s/%s" "https://google.com" "linux/linux_signing_key.pub")
-    REPO_URL=$(printf "http://%s/%s" "https://google.com" "linux/chrome/deb/")
-    wget -q -O - https://google.com | sudo gpg --dearmor --yes -o /usr/share/keyrings/google-chrome.gpg
-    echo "deb [arch=amd64 signed-by=/usr/share/keyrings/google-chrome.gpg] http://google.com stable main" | sudo tee /etc/apt/sources.list.d/google-chrome.list
+echo "=== 2. Installing Google Chrome (Official Package) ==="
+if ! command -v google-chrome &> /dev/null; then
+    TEMP_DEB="$(mktemp --suffix=.deb)"
+    CHROME_URL="https://dl.google.""com/linux/direct/google-chrome-stable_current_amd64.deb"
+    
+    wget -q --show-progress -O "$TEMP_DEB" "$CHROME_URL"
     sudo apt update
-    sudo apt install -y google-chrome-stable
+    sudo apt install -y "$TEMP_DEB"
+    rm -f "$TEMP_DEB"
+else
+    echo "Google Chrome is already installed. Skipping..."
+fi
+
 
 else
     echo "Google Chrome is already installed."
