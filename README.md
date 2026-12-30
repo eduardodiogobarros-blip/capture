@@ -54,9 +54,13 @@ After running `install.sh`, the extension files are ready inside `~/extensao-ia`
 3. In the **top-right corner**, toggle **Developer mode** **ON**.
 4. In the **top-left corner**, click the **Load unpacked** button.
 5. In the file selection window:
-   * Navigate to your Capture directory.
-   * Select the `~/extensao-ia (or the chrome-extension folder)` folder.
-   * Click **Select** (or **Open**).
+
+    - Navigate to your **Home** directory (`~`).
+    - Select the **`extensao-ia`** folder (`~/extensao-ia`).
+    - Click **Select** (or **Open**).
+
+> **⚠️ Important:** You **must** load the extension from **`~/extensao-ia`** (and **not** from the repository's `chrome-extension/` folder). During capture, `~/captura_ia.sh` saves the temporary screenshot (`ultima_captura.png`) directly inside `~/extensao-ia` so the extension can read and upload it.
+
 6. Verify that **Google AI Auto-Paste & Send (v1.1)** appears in your extensions list with its toggle switched **ON** and zero errors.
 
 ---
