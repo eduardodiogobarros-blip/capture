@@ -1,6 +1,6 @@
 # readme 
 # 📸 Capture - Snap to Google AI Mode (Ubuntu Wayland + Chrome)
-![Demo](./Snap-to-Google-AI-Package/demo.gif)
+![Demo](./demo.gif)
 
 
 An automation tool for **Ubuntu (GNOME Wayland)** that lets you select any screen region using a global shortcut (`Ctrl + Shift + D`), brings Google Chrome to the foreground without duplicating tabs, and automatically uploads and submits the screenshot to **Google AI Mode** (`https://google.com`).
@@ -55,7 +55,7 @@ After running `install.sh`, the extension files are ready inside `~/extensao-ia`
 4. In the **top-left corner**, click the **Load unpacked** button.
 5. In the file selection window:
    * Navigate to your Capture directory.
-   * Select the `Snap-to-Google-AI-Package/chrome-extension` folder.
+   * Select the `~/extensao-ia (or the chrome-extension folder)` folder.
    * Click **Select** (or **Open**).
 6. Verify that **Google AI Auto-Paste & Send (v1.1)** appears in your extensions list with its toggle switched **ON** and zero errors.
 
@@ -77,3 +77,6 @@ After running `install.sh`, the extension files are ready inside `~/extensao-ia`
   If you modify `content.js` or `background.js` inside `~/extensao-ia`, open `chrome://extensions/` and click the **Reload (circular arrow)** icon on the extension card.
 * **Chrome Does Not Come to the Foreground:**
   Make sure you logged out and logged back in after installing **Window Calls**, and check that it is enabled inside **Extension Manager**.
+
+
+> **⚠️ Important:** Always load the unpacked Chrome extension from **`~/extensao-ia`** (created by `install.sh`), as `~/captura_ia.sh` saves temporary screenshots directly inside that folder.

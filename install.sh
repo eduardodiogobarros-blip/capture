@@ -20,11 +20,6 @@ else
     echo "Google Chrome is already installed. Skipping..."
 fi
 
-
-else
-    echo "Google Chrome is already installed."
-fi
-
 echo "=== 3. Installing GNOME 'Window Calls' Extension (Wayland Focus Support) ==="
 pipx install gnome-extensions-cli --system-site-packages 2>/dev/null || true
 "$HOME/.local/bin/gext" install window-calls@domandoman.xyz 2>/dev/null || true
